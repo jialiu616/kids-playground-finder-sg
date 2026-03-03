@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Singapore Kids Playground Finder</title>
+    <meta name="description" content="Find the perfect playground for your children in Singapore with our comprehensive playground finder. Filter by location, facilities, age groups, and more.">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Google Maps API -->
+    <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&libraries=places"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>🇸🇬 Playground Finder SG</h1>
+                    <p>Discover amazing play spaces for your kids</p>
+                </div>
+                <nav class="main-nav">
+                    <button id="favorites-btn" class="nav-btn">
+                        <span class="heart-icon">❤️</span>
+                        <span>Favorites</span>
+                        <span id="favorites-count" class="badge">0</span>
+                    </button>
+                    <button id="about-btn" class="nav-btn">About</button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Search and Filters Section -->
+            <section class="search-section">
+                <div class="search-container">
+                    <div class="search-bar">
+                        <input type="text" id="search-input" placeholder="Search playgrounds, locations, or facilities...">
+                        <button id="search-btn" class="search-btn">
+                            <span class="search-icon">🔍</span>
+                        </button>
+                    </div>
+                    
+                    <!-- Filter Toggle Button -->
+                    <button id="toggle-filters" class="filter-toggle-btn">
+                        <span>Filters</span>
+                        <span class="filter-icon">⚙️</span>
+                    </button>
+                </div>
+
+                <!-- Filters Panel -->
+                <div id="filters-panel" class="filters-panel">
+                    <form id="playground-filter-form" class="filter-form">
+                        <div class="filter-row">
+                            <!-- Location Filter -->
+                            <div class="filter-group">
+                                <label for="region-filter">Location</label>
+                                <select id="region-filter" name="region">
+                                    <option value="">All Regions</option>
+                                    <option value="central">Central</option>
+                                    <option value="north">North</option>
+                                    <option value="south">South</option>
+                                    <option value="east">East</option>
+                                    <option value="west">West</option>
+                                </select>
+                            </div>
+
+                            <!-- Age Group Filter -->
+                            <div class="filter-group">
+                                <label for="age-filter">Age Group</label>
+                                <select id="age-filter" name="ageGroup">
+                                    <option value="">All Ages</option>
+                                    <option value="toddlers">Toddlers (1-3)</option>
+                                    <option value="preschoolers">Preschoolers (4-6)</option>
+                                    <option value="school-age">School Age (7-12)</option>
+                                    <option value="teens">Teens (13+)</option>
+                                </select>
+                            </div>
+
+                            <!-- Indoor/Outdoor Filter -->
+                            <div class="filter-group">
+                                <label for="type-filter">Type</label>
+                                <select id="type-filter" name="type">
+                                    <option value="">Any Type</option>
+                                    <option value="indoor">Indoor</option>
+                                    <option value="outdoor">Outdoor</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="filter-row">
+                            <!-- Weather Suitability -->
+                            <div class="filter-group">
+                                <label>Weather Suitable For</label>
+                                <div class="checkbox-group">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="weather" value="sunny">
+                                        <span class="checkmark">☀️ Sunny</span>
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="weather" value="rainy">
+                                        <span class="checkmark">🌧️ Rainy</span>
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="weather" value="hot">
+                                        <span class="checkmark">🥵 Hot</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <!-- Cost Filter -->
+                            <div class="filter-group">
+                                <label for="cost-filter">Cost</label>
+                                <select id="cost-filter" name="cost">
+                                    <option value="">Any Cost</option>
+                                    <option value="free">Free</option>
+                                    <option value="paid">Paid</option>
+                                </select>
+                            </div>
+
+                            <!-- Minimum Rating -->
+                            <div class="filter-group">
+                                <label for="rating-filter">Minimum Rating</label>
+                                <select id="rating-filter" name="rating">
+                                    <option value="0">Any Rating</option>
+                                    <option value="4">4+ Stars</option>
+                                    <option value="4.5">4.5+ Stars</option>
+                                    <option value="5">5 Stars</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="filter-row">
+                            <!-- Facilities Filter -->
+                            <div class="filter-group wide">
+                                <label>Facilities</label>
+                                <div class="checkbox-grid">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="facilities" value="slides">
+                                        <span class="checkmark">Slides</span>
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="facilities" value="swings">
+                                        <span class="checkmark">Swings</span>
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="facilities" value="climbing">
+                                        <span class="checkmark">Climbing</span>
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="facilities" value="sandpit">
+                                        <span class="checkmark">Sandpit</span>
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="facilities" value="water-play">
+                                        <span class="checkmark">Water Play</span>
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="facilities" value="sports">
+                                        <span class="checkmark">Sports</span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="filter-row">
+                            <!-- Features Filter -->
+                            <div class="filter-group wide">
+                                <label>Features</label>
+                                <div class="checkbox-grid">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="features" value="shaded">
+                                        <span class="checkmark">Shaded Areas</span>
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="features" value="covered">
+                                        <span class="checkmark">Covered</span>
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="features" value="toilets">
+                                        <span class="checkmark">Toilets</span>
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="features" value="parking">
+                                        <span class="checkmark">Parking</span>
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="features" value="wheelchair">
+                                        <span class="checkmark">Wheelchair Accessible</span>
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="features" value="food">
+                                        <span class="checkmark">Near Food</span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="filter-actions">
+                            <button type="submit" class="btn-primary">Apply Filters</button>
+                            <button type="reset" class="btn-secondary">Reset All</button>
+                        </div>
+                    </form>
+                </div>
+            </section>
+
+            <!-- Results Section -->
+            <section class="results-section">
+                <div class="results-header">
+                    <div class="results-info">
+                        <h2>Playground Results</h2>
+                        <p id="results-count">Showing all playgrounds</p>
+                    </div>
+                    <div class="view-controls">
+                        <div class="sort-control">
+                            <label for="sort-by">Sort by:</label>
+                            <select id="sort-by">
+                                <option value="relevance">Relevance</option>
+                                <option value="rating">Rating</option>
+                                <option value="distance">Distance</option>
+                                <option value="name">Name</option>
+                            </select>
+                        </div>
+                        <div class="view-toggle">
+                            <button id="list-view-toggle" class="view-btn active">
+                                <span>📋</span> List
+                            </button>
+                            <button id="map-view-toggle" class="view-btn">
+                                <span>🗺️</span> Map
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Results Container -->
+                <div class="results-container">
+                    <!-- List View -->
+                    <div id="list-view" class="view active">
+                        <div id="results-container" class="playgrounds-grid">
+                            <!-- Playground cards will be dynamically inserted here -->
+                            <div class="loading-placeholder">
+                                <div class="spinner"></div>
+                                <p>Loading playgrounds...</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Map View -->
+                    <div id="map-view" class="view">
+                        <div id="map-container" class="map-wrapper"></div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 Playground Finder SG. Helping families discover great play spaces.</p>
+                <div class="footer-links">
+                    <a href="#about">About</a>
+                    <a href="#contact">Contact</a>
+                    <a href="#privacy">Privacy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for Playground Details -->
+    <div id="playground-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div id="modal-body">
+                <!-- Playground details will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/filters.js"></script>
+    <script src="js/map.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,422 @@
+[
+  {
+    "id": "community_1",
+    "name": "Woodlands Waterfront Park Playground",
+    "address": "10A Admiralty Road, Singapore 737010",
+    "postalCode": "737010",
+    "coordinates": {
+      "lat": 1.4420,
+      "lng": 103.7920
+    },
+    "region": "north",
+    "type": "outdoor",
+    "weatherSuitable": ["sunny", "hot"],
+    "cost": "free",
+    "ageGroups": ["toddlers", "preschoolers", "school-age"],
+    "facilities": ["slides", "swings", "climbing", "sandpit"],
+    "features": {
+      "shaded": true,
+      "covered": false,
+      "toilets": true,
+      "parking": true,
+      "wheelchairAccessible": true,
+      "food": true
+    },
+    "operatingHours": "5:00 AM - 12:00 AM",
+    "rating": 4.3,
+    "reviews": 78,
+    "lastUpdated": "2026-02-15T10:30:00Z"
+  },
+  {
+    "id": "community_2",
+    "name": "Pasir Ris Park Playground",
+    "address": "100 Pasir Ris Central, Singapore 519643",
+    "postalCode": "519643",
+    "coordinates": {
+      "lat": 1.3730,
+      "lng": 103.9490
+    },
+    "region": "east",
+    "type": "outdoor",
+    "weatherSuitable": ["sunny", "rainy"],
+    "cost": "free",
+    "ageGroups": ["preschoolers", "school-age", "teens"],
+    "facilities": ["slides", "swings", "climbing", "water-play", "sports"],
+    "features": {
+      "shaded": true,
+      "covered": true,
+      "toilets": true,
+      "parking": true,
+      "wheelchairAccessible": true,
+      "food": true
+    },
+    "operatingHours": "5:00 AM - 12:00 AM",
+    "rating": 4.6,
+    "reviews": 167,
+    "lastUpdated": "2026-02-20T14:15:00Z"
+  },
+  {
+    "id": "community_3",
+    "name": "Kent Ridge Park Adventure Playground",
+    "address": "2001 Southern Ridges, Singapore 119261",
+    "postalCode": "119261",
+    "coordinates": {
+      "lat": 1.2750,
+      "lng": 103.8070
+    },
+    "region": "south",
+    "type": "outdoor",
+    "weatherSuitable": ["sunny"],
+    "cost": "free",
+    "ageGroups": ["school-age", "teens"],
+    "facilities": ["climbing", "sports", "adventure"],
+    "features": {
+      "shaded": false,
+      "covered": false,
+      "toilets": true,
+      "parking": true,
+      "wheelchairAccessible": false,
+      "food": false
+    },
+    "operatingHours": "6:00 AM - 10:00 PM",
+    "rating": 4.4,
+    "reviews": 92,
+    "lastUpdated": "2026-02-18T09:45:00Z"
+  },
+  {
+    "id": "community_4",
+    "name": "Punggol Waterway Park Playground",
+    "address": "81 Punggol Central, Singapore 828848",
+    "postalCode": "828848",
+    "coordinates": {
+      "lat": 1.3980,
+      "lng": 103.9070
+    },
+    "region": "north",
+    "type": "outdoor",
+    "weatherSuitable": ["sunny", "hot"],
+    "cost": "free",
+    "ageGroups": ["toddlers", "preschoolers", "school-age"],
+    "facilities": ["slides", "swings", "climbing", "sandpit", "water-play"],
+    "features": {
+      "shaded": true,
+      "covered": false,
+      "toilets": true,
+      "parking": true,
+      "wheelchairAccessible": true,
+      "food": true
+    },
+    "operatingHours": "5:00 AM - 12:00 AM",
+    "rating": 4.5,
+    "reviews": 124,
+    "lastUpdated": "2026-02-22T16:20:00Z"
+  },
+  {
+    "id": "community_5",
+    "name": "Botanic Gardens Eco-Garden",
+    "address": "1 Cluny Road, Singapore 259569",
+    "postalCode": "259569",
+    "coordinates": {
+      "lat": 1.3130,
+      "lng": 103.8160
+    },
+    "region": "central",
+    "type": "outdoor",
+    "weatherSuitable": ["sunny", "rainy"],
+    "cost": "free",
+    "ageGroups": ["toddlers", "preschoolers"],
+    "facilities": ["slides", "swings", "sandpit", "nature-play"],
+    "features": {
+      "shaded": true,
+      "covered": true,
+      "toilets": true,
+      "parking": true,
+      "wheelchairAccessible": true,
+      "food": true
+    },
+    "operatingHours": "5:00 AM - 12:00 AM",
+    "rating": 4.8,
+    "reviews": 201,
+    "lastUpdated": "2026-02-25T11:30:00Z"
+  },
+  {
+    "id": "mall_1",
+    "name": "KidZania Singapore - KidZ Clubhouse",
+    "address": "50 Jurong Gateway Road, #03-01/02, Singapore 608549",
+    "postalCode": "608549",
+    "coordinates": {
+      "lat": 1.3333,
+      "lng": 103.7425
+    },
+    "region": "west",
+    "type": "indoor",
+    "weatherSuitable": ["rainy", "hot", "sunny"],
+    "cost": "paid",
+    "ageGroups": ["toddlers", "preschoolers", "school-age", "teens"],
+    "facilities": ["role-play", "educational", "interactive", "creative"],
+    "features": {
+      "shaded": true,
+      "covered": true,
+      "toilets": true,
+      "parking": true,
+      "wheelchairAccessible": true,
+      "food": true
+    },
+    "operatingHours": "10:00 AM - 7:00 PM",
+    "rating": 4.7,
+    "reviews": 2341,
+    "lastUpdated": "2026-02-28T15:45:00Z"
+  },
+  {
+    "id": "mall_2",
+    "name": "Suntec City - Sky Garden Playground",
+    "address": "3 Temasek Boulevard, #04-01, Singapore 038983",
+    "postalCode": "038983",
+    "coordinates": {
+      "lat": 1.2950,
+      "lng": 103.8590
+    },
+    "region": "central",
+    "type": "indoor",
+    "weatherSuitable": ["rainy", "hot"],
+    "cost": "free",
+    "ageGroups": ["toddlers", "preschoolers", "school-age"],
+    "facilities": ["slides", "ball pit", "soft play", "interactive"],
+    "features": {
+      "shaded": true,
+      "covered": true,
+      "toilets": true,
+      "parking": true,
+      "wheelchairAccessible": true,
+      "food": true
+    },
+    "operatingHours": "10:00 AM - 10:00 PM",
+    "rating": 4.2,
+    "reviews": 567,
+    "lastUpdated": "2026-02-27T12:30:00Z"
+  },
+  {
+    "id": "mall_3",
+    "name": "VivoCity - Pirate's Cove Soft Play",
+    "address": "1 HarbourFront Walk, #02-108, Singapore 098585",
+    "postalCode": "098585",
+    "coordinates": {
+      "lat": 1.2640,
+      "lng": 103.8220
+    },
+    "region": "south",
+    "type": "indoor",
+    "weatherSuitable": ["rainy", "hot", "sunny"],
+    "cost": "paid",
+    "ageGroups": ["toddlers", "preschoolers"],
+    "facilities": ["soft play", "ball pit", "slides", "climbing"],
+    "features": {
+      "shaded": true,
+      "covered": true,
+      "toilets": true,
+      "parking": true,
+      "wheelchairAccessible": true,
+      "food": true
+    },
+    "operatingHours": "10:00 AM - 10:00 PM",
+    "rating": 4.4,
+    "reviews": 892,
+    "lastUpdated": "2026-02-26T18:15:00Z"
+  },
+  {
+    "id": "neighbourhood_1",
+    "name": "Ang Mo Kio Hub - Community Playground",
+    "address": "257A Ang Mo Kio Avenue 2, Singapore 561257",
+    "postalCode": "561257",
+    "coordinates": {
+      "lat": 1.3700,
+      "lng": 103.8480
+    },
+    "region": "north",
+    "type": "outdoor",
+    "weatherSuitable": ["sunny", "hot"],
+    "cost": "free",
+    "ageGroups": ["toddlers", "preschoolers", "school-age"],
+    "facilities": ["slides", "swings", "climbing", "sandpit"],
+    "features": {
+      "shaded": true,
+      "covered": false,
+      "toilets": true,
+      "parking": true,
+      "wheelchairAccessible": true,
+      "food": false
+    },
+    "operatingHours": "Dawn to Dusk",
+    "rating": 4.1,
+    "reviews": 67,
+    "lastUpdated": "2026-02-24T09:20:00Z"
+  },
+  {
+    "id": "neighbourhood_2",
+    "name": "Tampines Central Community Playground",
+    "address": "10 Tampines Central, Singapore 529536",
+    "postalCode": "529536",
+    "coordinates": {
+      "lat": 1.3520,
+      "lng": 103.9450
+    },
+    "region": "east",
+    "type": "outdoor",
+    "weatherSuitable": ["sunny", "rainy"],
+    "cost": "free",
+    "ageGroups": ["toddlers", "preschoolers", "school-age", "teens"],
+    "facilities": ["slides", "swings", "climbing", "sports", "fitness"],
+    "features": {
+      "shaded": true,
+      "covered": true,
+      "toilets": true,
+      "parking": true,
+      "wheelchairAccessible": true,
+      "food": true
+    },
+    "operatingHours": "5:00 AM - 12:00 AM",
+    "rating": 4.3,
+    "reviews": 145,
+    "lastUpdated": "2026-02-23T14:40:00Z"
+  },
+  {
+    "id": "premium_1",
+    "name": "Kidz Cave Premium Play Centre",
+    "address": "80 Marine Parade Road, #03-12, Singapore 449269",
+    "postalCode": "449269",
+    "coordinates": {
+      "lat": 1.3030,
+      "lng": 103.9080
+    },
+    "region": "east",
+    "type": "indoor",
+    "weatherSuitable": ["rainy", "hot", "sunny"],
+    "cost": "paid",
+    "ageGroups": ["toddlers", "preschoolers", "school-age"],
+    "facilities": ["multi-level", "themed zones", "educational", "physical"],
+    "features": {
+      "shaded": true,
+      "covered": true,
+      "toilets": true,
+      "parking": true,
+      "wheelchairAccessible": true,
+      "food": true
+    },
+    "operatingHours": "9:00 AM - 8:00 PM",
+    "rating": 4.9,
+    "reviews": 1203,
+    "lastUpdated": "2026-02-28T11:15:00Z"
+  },
+  {
+    "id": "premium_2",
+    "name": "Adventure HQ Extreme Play",
+    "address": "3155 Commonwealth Avenue West, Singapore 129588",
+    "postalCode": "129588",
+    "coordinates": {
+      "lat": 1.3190,
+      "lng": 103.7650
+    },
+    "region": "west",
+    "type": "indoor",
+    "weatherSuitable": ["rainy", "hot"],
+    "cost": "paid",
+    "ageGroups": ["school-age", "teens"],
+    "facilities": ["obstacle course", "climbing walls", "zip lines", "trampoline"],
+    "features": {
+      "shaded": true,
+      "covered": true,
+      "toilets": true,
+      "parking": true,
+      "wheelchairAccessible": false,
+      "food": true
+    },
+    "operatingHours": "10:00 AM - 9:00 PM",
+    "rating": 4.6,
+    "reviews": 756,
+    "lastUpdated": "2026-02-27T16:30:00Z"
+  },
+  {
+    "id": "beach_1",
+    "name": "Siloso Beach Playground",
+    "address": "20 Beach View, Singapore 098765",
+    "postalCode": "098765",
+    "coordinates": {
+      "lat": 1.2540,
+      "lng": 103.8180
+    },
+    "region": "south",
+    "type": "outdoor",
+    "weatherSuitable": ["sunny"],
+    "cost": "free",
+    "ageGroups": ["preschoolers", "school-age", "teens"],
+    "facilities": ["beach play", "sand castle", "water play", "sports"],
+    "features": {
+      "shaded": false,
+      "covered": false,
+      "toilets": true,
+      "parking": true,
+      "wheelchairAccessible": true,
+      "food": true
+    },
+    "operatingHours": "7:00 AM - 10:00 PM",
+    "rating": 4.5,
+    "reviews": 312,
+    "lastUpdated": "2026-02-25T13:45:00Z"
+  },
+  {
+    "id": "nature_1",
+    "name": "Mandrake Nature Discovery Playground",
+    "address": "21 Mandrake Road, Singapore 123456",
+    "postalCode": "123456",
+    "coordinates": {
+      "lat": 1.3250,
+      "lng": 103.8350
+    },
+    "region": "central",
+    "type": "outdoor",
+    "weatherSuitable": ["sunny", "rainy"],
+    "cost": "free",
+    "ageGroups": ["toddlers", "preschoolers", "school-age"],
+    "facilities": ["nature play", "exploration", "educational", "sensory"],
+    "features": {
+      "shaded": true,
+      "covered": false,
+      "toilets": true,
+      "parking": true,
+      "wheelchairAccessible": true,
+      "food": false
+    },
+    "operatingHours": "6:00 AM - 8:00 PM",
+    "rating": 4.7,
+    "reviews": 189,
+    "lastUpdated": "2026-02-24T10:20:00Z"
+  },
+  {
+    "id": "urban_1",
+    "name": "Henderson Waves Playground",
+    "address": "61 Telok Blangah Heights Park, Singapore 098870",
+    "postalCode": "098870",
+    "coordinates": {
+      "lat": 1.2670,
+      "lng": 103.8080
+    },
+    "region": "south",
+    "type": "outdoor",
+    "weatherSuitable": ["sunny", "hot"],
+    "cost": "free",
+    "ageGroups": ["school-age", "teens"],
+    "facilities": ["unique architecture", "photography spots", "scenic views", "exercise"],
+    "features": {
+      "shaded": false,
+      "covered": false,
+      "toilets": true,
+      "parking": true,
+      "wheelchairAccessible": false,
+      "food": false
+    },
+    "operatingHours": "5:00 AM - 12:00 AM",
+    "rating": 4.8,
+    "reviews": 445,
+    "lastUpdated": "2026-02-26T14:35:00Z"
+  }
+]
